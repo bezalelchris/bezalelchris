@@ -17,14 +17,14 @@ I like building at both ends of the stack: Linux kernel modules and parsers in C
     <td width="50%" valign="top">
       <a href="https://github.com/bezalelchris/Show-Radar"><img src="https://raw.githubusercontent.com/bezalelchris/Show-Radar/main/docs/screenshot.png" alt="Show Radar"></a>
       <h3>Show Radar</h3>
-      Concert alerts for artists you follow. Cleans messy Ticketmaster listings and merges duplicates: <b>600 listings → 544 shows</b>, perfect precision and recall on a hand-labeled eval set, enforced in CI.
+      Concert alerts for artists you follow. Cleans messy Ticketmaster listings and merges duplicates: <b>600 listings → 544 shows</b>. Rules tuned on 78 hand-labeled pairs, with a 95% precision and recall gate in CI.
       <br><br>
       <sub>Python · FastAPI · SQLite · pytest · GitHub Actions</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://bezalelchris.github.io/Data-Structure-Visualizer/"><img src="https://raw.githubusercontent.com/bezalelchris/Data-Structure-Visualizer/main/docs/screenshot.png" alt="Sorting Visualizer"></a>
       <h3>Sorting Visualizer</h3>
-      Four sorting algorithms, step by step, with live comparison and swap counts. At n = 120, insertion sort takes thousands of comparisons; merge sort takes about 700.
+      Six sorting algorithms, step by step, with live comparison and swap counts. At n = 120, insertion sort takes thousands of comparisons; merge sort takes about 700.
       <br><br>
       <sub>JavaScript · HTML · CSS · <a href="https://github.com/bezalelchris/Data-Structure-Visualizer">code</a></sub>
     </td>
@@ -46,8 +46,6 @@ I like building at both ends of the stack: Linux kernel modules and parsers in C
     </td>
   </tr>
 </table>
-
-Also built: an **NLP sentiment analyzer** web app (Python, Flask, Streamlit, scikit-learn) at 90%+ accuracy, deployed on Render.
 
 ## Under the hood
 
@@ -78,7 +76,7 @@ Coursework I'm proudest of, all in C and C++:
 ## Toolbox
 
 <p align="center">
-  <img src="assets/skills.svg" alt="Languages: Java, C, C++, Python, JavaScript, SQL, Bash, Prolog, HTML, CSS. Systems: Linux kernel modules, ioctl and block I/O, recursive-descent parsers, LL(1) parsing, JUCE. Backend and data: FastAPI, Flask, REST APIs, MongoDB, Elasticsearch, SQLite, Supabase. Frontend: Angular 19, PrimeNG, vanilla JS, responsive and accessible UI, Streamlit. AI and ML: scikit-learn, NLP sentiment analysis, evaluation sets and metrics. Cloud and tools: AWS, Render, GitHub Pages, GitHub Actions, pytest, Git, Linux. Ways of working: Scrum master, Taiga, Trello, code review and PRs, Fanuc robot programming." width="100%">
+  <img src="assets/skills.svg" alt="Languages: Java, C, C++, Python, JavaScript, SQL, Bash, Prolog, HTML, CSS. Systems: Linux kernel modules, ioctl and block I/O, recursive-descent parsers, LL(1) parsing, JUCE. Backend and data: FastAPI, Flask, REST APIs, MongoDB, Elasticsearch, SQLite, Supabase. Frontend: Angular 19, PrimeNG, vanilla JS, responsive and accessible UI, Streamlit. AI and ML: scikit-learn, evaluation sets and metrics. Cloud and tools: AWS, Render, GitHub Pages, GitHub Actions, pytest, Git, Linux. Ways of working: Scrum master, Taiga, Trello, code review and PRs, Fanuc robot programming." width="100%">
 </p>
 
 <br>
